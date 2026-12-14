@@ -1,8 +1,6 @@
-<div align="center">
+<div>
 
-<a href="https://github.com/ren-renn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=6E7681&center=true&vCenter=true&width=600&lines=Hi,+I'm+Ren+%F0%9F%91%8B" alt="Hi, I'm Ren" />
-</a>
+Hi, I'm Ren
 
 </div>
 
