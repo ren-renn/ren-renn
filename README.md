@@ -1,8 +1,4 @@
-<div>
-
 # Hi, I'm Ren De Guzman
-
-</div>
 
 ### Tech stack
 
